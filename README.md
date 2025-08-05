@@ -77,3 +77,14 @@ Este comando:
 - `DELETE api/maquinas/{id}` — Eliminar una máquina
 
 Todos los endpoints retornan respuestas en formato JSON y validan los campos necesarios.
+
+## Uso de asistentes IA
+
+Durante el desarrollo del sistema se utilizaron herramientas de inteligencia artificial para facilitar tareas específicas de codificación, revisión y diseño de lógica de negocio.
+
+| Asistente | Prompt / Acción | Aplicación práctica |
+|-----------|------------------|---------------------|
+| ChatGPT-4 (OpenAI) | “Regla de negocio: penalizar día miércoles en 2.5 horas y otros días 1.5 horas teniendo en cuenta una inactividad menor a 5 horas; ¿cómo expresarlo en un loop utilizando Carbon?” | Ayuda para estructurar la lógica condicional dentro del método `calcularInactividad()` con fechas en Laravel |
+| GitHub Copilot | Comentarios en archivos clave para solicitar sugerencias de código, refactorización y revisión | Apoyo para revisar y completar métodos repetitivos como `update`, `foreach` de tareas, y sugerencias de nombres de variables coherentes |
+
+Todas las recomendaciones generadas por IA fueron revisadas, adaptadas y validadas antes de su integración en el proyecto final.
