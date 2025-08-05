@@ -16,8 +16,8 @@ Este sistema permite gestionar máquinas, tareas y calcular automáticamente la 
 ### 1. Clonar Repositorio
 
 ```bash
-git clone <URL_DEL_REPOSITORIO>
-cd <nombre_del_proyecto>
+git clone https://github.com/Maika26/app-maquinas.git
+cd app-maquinas
 ```
 
 ### 2. Instalar Dependencias
